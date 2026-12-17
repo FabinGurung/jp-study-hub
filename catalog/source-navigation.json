@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "purpose": "public-safe source navigation, not extraction authority",
+  "observed_date": "2026-12-17",
+  "owner": "jp-study-hub",
+  "routes": [
+    {
+      "group": "programs",
+      "title": "MSc Structural Engineering",
+      "description": "Source archive and subject study systems",
+      "url": "https://drive.google.com/drive/u/0/search?q=01%20MSc%20Structural%20Engineering",
+      "kind": "Signed-in Drive search"
+    },
+    {
+      "group": "programs",
+      "title": "MSc Construction Management",
+      "description": "Program controls and school-project sources",
+      "url": "https://drive.google.com/drive/u/0/search?q=02%20MSc%20Construction%20Management",
+      "kind": "Signed-in Drive search"
+    },
+    {
+      "group": "programs",
+      "title": "Study Resources guide",
+      "description": "Exact original links for authorized accounts",
+      "url": "https://drive.google.com/drive/u/0/search?q=00%20START%20HERE%20%E2%80%94%20Study%20Resources",
+      "kind": "Signed-in Drive search"
+    },
+    {
+      "group": "lok-sewa",
+      "title": "APEX notes",
+      "description": "Original collection; browse folders in Drive",
+      "url": "https://drive.google.com/drive/folders/1VfPmljdCgxbhMXcsqzPh72VYKKs8IBEo",
+      "kind": "Original folder"
+    },
+    {
+      "group": "lok-sewa",
+      "title": "Technical objective",
+      "description": "Construction materials, estimation and other MCQ notes",
+      "url": "https://drive.google.com/drive/folders/13LeCd9JQFRhl9a0X3rUq4w5y0H1pMfMt",
+      "kind": "Original folder"
+    },
+    {
+      "group": "lok-sewa",
+      "title": "Technical subjective",
+      "description": "Original discipline-wise collection",
+      "url": "https://drive.google.com/drive/folders/1Tv9y0mC4pWigcOgKKsgR9hm9t6V17NZT",
+      "kind": "Original folder"
+    },
+    {
+      "group": "lok-sewa",
+      "title": "General knowledge and IQ",
+      "description": "Original APEX GK/IQ folder",
+      "url": "https://drive.google.com/drive/folders/1_1yhkB8w1XmcWWUzUG-xDJuD1mudH_Dp",
+      "kind": "Original folder"
+    },
+    {
+      "group": "lok-sewa",
+      "title": "Objective question sets",
+      "description": "Exam papers in their original folder",
+      "url": "https://drive.google.com/drive/folders/11E7s0K8QKuV3G3Y8tAVfLyY9PiV4Nnbz",
+      "kind": "Original folder"
+    },
+    {
+      "group": "lok-sewa",
+      "title": "Subjective question sets",
+      "description": "Original question collection",
+      "url": "https://drive.google.com/drive/folders/1K3lXNfDZzPaIphhFeBEa3gISD6-j_65a",
+      "kind": "Original folder"
+    },
+    {
+      "group": "disciplines",
+      "title": "RCC and structures",
+      "description": "Original notes",
+      "url": "https://drive.google.com/drive/folders/1hyzqbo4ljTS0ITdL6yuEMhRYvVRwqR69",
+      "kind": "Original folder"
+    },
+    {
+      "group": "disciplines",
+      "title": "Geotechnical engineering",
+      "description": "Original notes",
+      "url": "https://drive.google.com/drive/folders/1VwGpkz-PEqTg0V3J_uu2iq_nbKgZ6fAc",
+      "kind": "Original folder"
+    },
+    {
+      "group": "disciplines",
+      "title": "Highway and transportation",
+      "description": "Original notes",
+      "url": "https://drive.google.com/drive/folders/1DQUavcqikMsPnmat9wOtSAPe5qkE1TmZ",
+      "kind": "Original folder"
+    },
+    {
+      "group": "disciplines",
+      "title": "Hydrology",
+      "description": "Original notes",
+      "url": "https://drive.google.com/drive/folders/1hENrm7PozfVRNFND2Ljbfh51CYpOewlI",
+      "kind": "Original folder"
+    },
+    {
+      "group": "disciplines",
+      "title": "Engineering economics",
+      "description": "Original notes and practice materials",
+      "url": "https://drive.google.com/drive/folders/1EjELUvTL57s2Y0fzeFB7FtJ_eJXxIvxq",
+      "kind": "Original folder"
+    },
+    {
+      "group": "papers",
+      "title": "Civil Engineer — 2081-05-29",
+      "description": "Objective examination paper; answer key not verified",
+      "url": "https://drive.google.com/file/d/1gRHBhSMvvSrJiNHrGxzwcH5qMH_KR1VX/view",
+      "kind": "Original PDF"
+    },
+    {
+      "group": "papers",
+      "title": "Civil Engineer — 2081-05-08",
+      "description": "Examination paper; answer key not verified",
+      "url": "https://drive.google.com/file/d/1yOBP1mpzpogmplTo7FqApPMWap6nuHAp/view",
+      "kind": "Original PDF"
+    },
+    {
+      "group": "papers",
+      "title": "APEX economics practice — set 1",
+      "description": "Original practice PDF",
+      "url": "https://drive.google.com/file/d/1xadI-EcX6JhxJX9TCdnU-iaQde25aNjc/view",
+      "kind": "Original PDF"
+    },
+    {
+      "group": "professional",
+      "title": "Nepal Engineering Council Act 2055",
+      "description": "Existing legal reference; not a complete licensure syllabus",
+      "url": "https://drive.google.com/file/d/1Ktsb-JQ7OEAzRvnyh_iPqp7S23dDO0Dg/view",
+      "kind": "Original PDF"
+    },
+    {
+      "group": "professional",
+      "title": "NEA engineering training",
+      "description": "Original class and standard-file collections; use authorized guide",
+      "url": "https://drive.google.com/drive/u/0/search?q=00%20START%20HERE%20%E2%80%94%20Study%20Resources",
+      "kind": "Signed-in Drive search"
+    },
+    {
+      "group": "professional",
+      "title": "NEC licensure",
+      "description": "Dedicated archive presently not verified as populated; see authorized guide",
+      "url": "https://drive.google.com/drive/u/0/search?q=00%20START%20HERE%20%E2%80%94%20Study%20Resources",
+      "kind": "Signed-in Drive search"
+    },
+    {
+      "group": "extraction",
+      "title": "Four-in-one extraction runs",
+      "description": "Existing run folders; continue from latest verified receipt",
+      "url": "https://drive.google.com/drive/u/0/search?q=04%20Extraction%20Runs",
+      "kind": "Signed-in Drive search"
+    },
+    {
+      "group": "extraction",
+      "title": "Shared extraction dashboard",
+      "description": "Published progress, not a live source synchronization guarantee",
+      "url": "https://pailapilates09-sys.github.io/CAD_Test-Facility/progress/",
+      "kind": "Progress dashboard"
+    },
+    {
+      "group": "extraction",
+      "title": "Research Lab",
+      "description": "Research papers and document engineering",
+      "url": "https://fabingurung.github.io/jp-research-lab/",
+      "kind": "Owner website"
+    }
+  ]
+}
