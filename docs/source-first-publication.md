@@ -23,3 +23,11 @@ The other authorized extraction operator continues from the latest verified exis
 
 ## Maintenance gate
 Before adding a source: resolve stable Drive identity and permissions; review classification; preserve original custody; update catalog and publication projection in the owner repo; verify URLs, route uniqueness, filtering and navigation; review deployment commit and actual live route. Record exact source and release evidence in the authorized Drive guide. Avoid claims of full synchronization without source-to-live readback.
+
+## R02 — hydropower, hierarchy and worked papers (17 December 2026)
+- PR #6: https://github.com/FabinGurung/jp-study-hub/pull/6
+- Publication commit: `fc0ddb83dd0fd0baeaab8c122605b7d743d95dcf`; successful deployment: https://github.com/FabinGurung/jp-study-hub/actions/runs/50026416434.
+- 29 curated source routes; new hierarchy and Hydropower pages. Dedicated coursework group retains the existing archive folder and six original ZIPs. Research Lab retains its active research corpus; extraction ownership unchanged.
+- MTH504 original 179-question master and 228 occurrences preserved. New paper selector exposes 16 events, with 14 expanded 2021 Fall answers and a public-safe seven-page PDF. Other papers use existing answers, not new detailed revisions. Source limitations retained. PDF SHA-256 `186ac746cea3e1bafe7d29aff69190407c032f7d5e021cc96f5de91f35459362`.
+- Superseded beta and shell publication routes removed (33 files); full prior state preserved in `archive/pages-pre-source-cleanup-20261217`. Corresponding obsolete working shell folders archived in authorized Drive; frozen control records preserved.
+- Browser access remains unavailable; successful Pages deployment and source-tree parity do not certify independent browser appearance. No A7 changes; no parallel extraction started.
