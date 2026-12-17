@@ -164,6 +164,49 @@
       "description": "Research papers and document engineering",
       "url": "https://fabingurung.github.io/jp-research-lab/",
       "kind": "Owner website"
+    },
+    {
+      "group": "hydropower",
+      "title": "MSc Hydropower Engineering",
+      "description": "Dedicated coursework group; use signed-in Drive discovery",
+      "url": "https://drive.google.com/drive/u/0/search?q=05%20MSc%20Hydropower%20Engineering",
+      "kind": "Signed-in Drive search"
+    },
+    {
+      "group": "hydropower",
+      "title": "Hydropower study and research",
+      "description": "Coursework, Lok Sewa resources and Research Lab navigation",
+      "url": "https://fabingurung.github.io/jp-study-hub/hydropower/",
+      "kind": "Study Hub page"
+    },
+    {
+      "group": "hydropower",
+      "title": "Lok Sewa hydropower notes",
+      "description": "Original APEX subject folder",
+      "url": "https://drive.google.com/drive/folders/1XFgbSXVOP2ilZAYWzBJeOGOurCQvW1Eq",
+      "kind": "Original folder"
+    },
+    {
+      "group": "hydropower",
+      "title": "Supplementary hydropower notes",
+      "description": "Existing Lok Sewa source folder",
+      "url": "https://drive.google.com/drive/folders/15bUXSL_8P2zxEoApQOwWqKfST_1PkTQ7",
+      "kind": "Original folder"
+    },
+    {
+      "group": "worked",
+      "title": "MTH504 past papers and worked answers",
+      "description": "All 16 recorded exam events; 2021 Fall expanded answer supplement",
+      "url": "https://fabingurung.github.io/jp-study-hub/subjects/mth504/answers/",
+      "kind": "Study Hub page"
+    },
+    {
+      "group": "worked",
+      "title": "MTH504 2021 Fall worked answers R01 PDF",
+      "description": "Seven-page detailed answer supplement; direct download",
+      "url": "https://fabingurung.github.io/jp-study-hub/subjects/mth504/answers/MTH504_2021_Fall_Worked_Answers_R01.pdf",
+      "kind": "Public study PDF"
     }
-  ]
+  ],
+  "revision": "source-navigation-r02"
 }
