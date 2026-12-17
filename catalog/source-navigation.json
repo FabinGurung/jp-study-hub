@@ -196,7 +196,7 @@
     {
       "group": "worked",
       "title": "MTH504 past papers and worked answers",
-      "description": "All 16 recorded exam events; 2021 Fall expanded answer supplement",
+      "description": "16 recorded events; 2021 and 2024 Fall expanded answer supplements",
       "url": "https://fabingurung.github.io/jp-study-hub/subjects/mth504/answers/",
       "kind": "Study Hub page"
     },
@@ -206,7 +206,14 @@
       "description": "Seven-page detailed answer supplement; direct download",
       "url": "https://fabingurung.github.io/jp-study-hub/subjects/mth504/answers/MTH504_2021_Fall_Worked_Answers_R01.pdf",
       "kind": "Public study PDF"
+    },
+    {
+      "group": "worked",
+      "title": "MTH504 2024 Fall worked answers R01 PDF",
+      "description": "15-page detailed worked paper; tables and original scan review",
+      "url": "https://fabingurung.github.io/jp-study-hub/subjects/mth504/answers/MTH504_2024_Fall_Worked_Answers_R01.pdf",
+      "kind": "Public study PDF"
     }
   ],
-  "revision": "source-navigation-r02"
+  "revision": "source-navigation-r03"
 }
