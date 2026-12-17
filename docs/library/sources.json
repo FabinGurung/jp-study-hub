@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "public-safe source navigation, not extraction authority",
-  "observed_date": "2026-12-17",
+  "observed_date": "2026-12-18",
   "owner": "jp-study-hub",
   "routes": [
     {
@@ -196,7 +196,7 @@
     {
       "group": "worked",
       "title": "MTH504 past papers and worked answers",
-      "description": "16 recorded events; 2021 and 2024 Fall expanded answer supplements",
+      "description": "16 recorded events; five expanded answer supplements, including 2025 Fall, 2025 Spring and 2026 Internal",
       "url": "https://fabingurung.github.io/jp-study-hub/subjects/mth504/answers/",
       "kind": "Study Hub page"
     },
@@ -212,6 +212,27 @@
       "title": "MTH504 2024 Fall worked answers R01 PDF",
       "description": "15-page detailed worked paper; tables and original scan review",
       "url": "https://fabingurung.github.io/jp-study-hub/subjects/mth504/answers/MTH504_2024_Fall_Worked_Answers_R01.pdf",
+      "kind": "Public study PDF"
+    },
+    {
+      "group": "worked",
+      "title": "MTH504 2025 FALL worked answers R01 PDF",
+      "description": "17-page A4 question-by-question edition; Frozen transcript study edition; original scan not independently located; spline and missing-data qualifications retained.",
+      "url": "https://fabingurung.github.io/jp-study-hub/subjects/mth504/answers/MTH504_2025_Fall_Worked_Answers_R01.pdf",
+      "kind": "Public study PDF"
+    },
+    {
+      "group": "worked",
+      "title": "MTH504 2025 SPRING worked answers R01 PDF",
+      "description": "16-page A4 question-by-question edition; Original scan checked; Q2(c) printed 20473 vs 2.0473; Q7(a) exponent discrepancy; both variants treated.",
+      "url": "https://fabingurung.github.io/jp-study-hub/subjects/mth504/answers/MTH504_2025_Spring_Worked_Answers_R01.pdf",
+      "kind": "Public study PDF"
+    },
+    {
+      "group": "worked",
+      "title": "MTH504 2026 INTERNAL worked answers R01 PDF",
+      "description": "15-page A4 question-by-question edition; Frozen transcript study edition; original scan not independently located; unspecified mesh and boundary conditions treated conditionally.",
+      "url": "https://fabingurung.github.io/jp-study-hub/subjects/mth504/answers/MTH504_2026_Internal_Worked_Answers_R01.pdf",
       "kind": "Public study PDF"
     }
   ],

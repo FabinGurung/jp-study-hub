@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": "R03",
+  "revision": "R04",
   "editions": [
     {
       "event_key": "2021-FALL",
@@ -19,6 +19,36 @@
       "layout": "15-page A4 question-by-question edition",
       "source_review": "Original scan checked; Q5(b) target discrepancy; Q6(b) symbolic extension",
       "sha256": "49a54455d3b1662bb7fb842e401756d79d6fb59fbb714236bb6f837539a58816"
+    },
+    {
+      "event_key": "2025-FALL",
+      "revision": "R01",
+      "questions": 16,
+      "supplement": "expanded-2025-fall.json",
+      "pdf": "MTH504_2025_Fall_Worked_Answers_R01.pdf",
+      "layout": "17-page A4 question-by-question edition",
+      "source_review": "Frozen transcript study edition; original scan not independently located; spline and missing-data qualifications retained.",
+      "sha256": "867eb18673c3df43558ce0cbf5fd394a83b1c2c1e56c79f7c8a988cae4fd8c0a"
+    },
+    {
+      "event_key": "2025-SPRING",
+      "revision": "R01",
+      "questions": 15,
+      "supplement": "expanded-2025-spring.json",
+      "pdf": "MTH504_2025_Spring_Worked_Answers_R01.pdf",
+      "layout": "16-page A4 question-by-question edition",
+      "source_review": "Original scan checked; Q2(c) printed 20473 vs 2.0473; Q7(a) exponent discrepancy; both variants treated.",
+      "sha256": "f9571a2750483031e391b708bb227f38a70eddac6c4dbe453ad97140b36198f7"
+    },
+    {
+      "event_key": "2026-INTERNAL",
+      "revision": "R01",
+      "questions": 14,
+      "supplement": "expanded-2026-internal.json",
+      "pdf": "MTH504_2026_Internal_Worked_Answers_R01.pdf",
+      "layout": "15-page A4 question-by-question edition",
+      "source_review": "Frozen transcript study edition; original scan not independently located; unspecified mesh and boundary conditions treated conditionally.",
+      "sha256": "ca655a43d040d2856de0541c5842406948763abc411d98082957bbe7a3a24924"
     }
   ]
 }
