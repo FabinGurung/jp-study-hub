@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "revision": "R03",
+  "editions": [
+    {
+      "event_key": "2021-FALL",
+      "revision": "R01",
+      "questions": 14,
+      "supplement": "expanded-2021-fall.json",
+      "pdf": "MTH504_2021_Fall_Worked_Answers_R01.pdf",
+      "layout": "Original detailed edition"
+    },
+    {
+      "event_key": "2024-FALL",
+      "revision": "R01",
+      "questions": 14,
+      "supplement": "expanded-2024-fall.json",
+      "pdf": "MTH504_2024_Fall_Worked_Answers_R01.pdf",
+      "layout": "15-page A4 question-by-question edition",
+      "source_review": "Original scan checked; Q5(b) target discrepancy; Q6(b) symbolic extension",
+      "sha256": "49a54455d3b1662bb7fb842e401756d79d6fb59fbb714236bb6f837539a58816"
+    }
+  ]
+}
