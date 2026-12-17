@@ -37,3 +37,10 @@ Before adding a source: resolve stable Drive identity and permissions; review cl
 - 30 curated routes; two detailed papers (2021 Fall and 2024 Fall), 28 expanded question occurrences. All 16 recorded events still available via the unchanged master. 2024 Fall R01 PDF: 15 A4 pages, SHA-256 `49a54455d3b1662bb7fb842e401756d79d6fb59fbb714236bb6f837539a58816`.
 - Original 2024 scan visually inspected: Q5(b) prints y(0.2), while frozen transcript requests y(2.0). Both explained; intended Milne answer conditional. Q6(b) symbolic Crank–Nicolson is an independently derived extension; mesh and final time missing. Frozen academic records not edited.
 - Future papers: create supplement using permanent question IDs, check original scan and source methods, include explicit uncertainty, produce PDF and editable master, add a record to `editions.json`, update source catalogue, verify both branches and deployment. Renderer now handles editions through manifest, question search/index and calculation tables. Do not infer publication from merged PR alone.
+
+
+## R04 — paper expansion and cabinet navigation (18 December 2026)
+- Five detailed examination events, 73 of 228 occurrences, with 45 additions. Original frozen 179-question master unchanged.
+- 2025 Spring scan reviewed; 2025 Fall and 2026 Internal transcript study editions only. Explicit source ambiguities retained.
+- 33 public-safe routes, grouped cabinet filters, search, and individual paper deep links. Original Drive sources and permissions preserved. Private cabinet snapshot remains in Drive only.
+- Deployment and readback evidence must be recorded after successful release.
