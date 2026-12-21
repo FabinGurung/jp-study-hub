@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "purpose": "public-safe source navigation, not extraction authority",
-  "observed_date": "2026-12-18",
+  "purpose": "Public metadata discovery only. Drive retains documents and permissions.",
+  "observed_date": "2026-12-21",
   "owner": "jp-study-hub",
   "routes": [
     {
@@ -9,232 +9,732 @@
       "title": "MSc Structural Engineering",
       "description": "Source archive and subject study systems",
       "url": "https://drive.google.com/drive/u/0/search?q=01%20MSc%20Structural%20Engineering",
-      "kind": "Signed-in Drive search"
+      "kind": "Signed-in Drive search",
+      "id": "r04-0",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "programs",
       "title": "MSc Construction Management",
       "description": "Program controls and school-project sources",
       "url": "https://drive.google.com/drive/u/0/search?q=02%20MSc%20Construction%20Management",
-      "kind": "Signed-in Drive search"
+      "kind": "Signed-in Drive search",
+      "id": "r04-1",
+      "level": "Masters",
+      "discipline": "Construction & Management",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "programs",
       "title": "Study Resources guide",
       "description": "Exact original links for authorized accounts",
       "url": "https://drive.google.com/drive/u/0/search?q=00%20START%20HERE%20%E2%80%94%20Study%20Resources",
-      "kind": "Signed-in Drive search"
+      "kind": "Signed-in Drive search",
+      "id": "r04-2",
+      "level": "General",
+      "discipline": "General",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "lok-sewa",
       "title": "APEX notes",
       "description": "Original collection; browse folders in Drive",
       "url": "https://drive.google.com/drive/folders/1VfPmljdCgxbhMXcsqzPh72VYKKs8IBEo",
-      "kind": "Original folder"
+      "kind": "Original folder",
+      "id": "r04-3",
+      "level": "Professional",
+      "discipline": "General",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "lok-sewa",
       "title": "Technical objective",
       "description": "Construction materials, estimation and other MCQ notes",
       "url": "https://drive.google.com/drive/folders/13LeCd9JQFRhl9a0X3rUq4w5y0H1pMfMt",
-      "kind": "Original folder"
+      "kind": "Original folder",
+      "id": "r04-4",
+      "level": "Professional",
+      "discipline": "General",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "lok-sewa",
       "title": "Technical subjective",
       "description": "Original discipline-wise collection",
       "url": "https://drive.google.com/drive/folders/1Tv9y0mC4pWigcOgKKsgR9hm9t6V17NZT",
-      "kind": "Original folder"
+      "kind": "Original folder",
+      "id": "r04-5",
+      "level": "Professional",
+      "discipline": "General",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "lok-sewa",
       "title": "General knowledge and IQ",
       "description": "Original APEX GK/IQ folder",
       "url": "https://drive.google.com/drive/folders/1_1yhkB8w1XmcWWUzUG-xDJuD1mudH_Dp",
-      "kind": "Original folder"
+      "kind": "Original folder",
+      "id": "r04-6",
+      "level": "Professional",
+      "discipline": "General",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "lok-sewa",
       "title": "Objective question sets",
       "description": "Exam papers in their original folder",
       "url": "https://drive.google.com/drive/folders/11E7s0K8QKuV3G3Y8tAVfLyY9PiV4Nnbz",
-      "kind": "Original folder"
+      "kind": "Original folder",
+      "id": "r04-7",
+      "level": "Professional",
+      "discipline": "General",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "lok-sewa",
       "title": "Subjective question sets",
       "description": "Original question collection",
       "url": "https://drive.google.com/drive/folders/1K3lXNfDZzPaIphhFeBEa3gISD6-j_65a",
-      "kind": "Original folder"
+      "kind": "Original folder",
+      "id": "r04-8",
+      "level": "Professional",
+      "discipline": "General",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "disciplines",
       "title": "RCC and structures",
       "description": "Original notes",
       "url": "https://drive.google.com/drive/folders/1hyzqbo4ljTS0ITdL6yuEMhRYvVRwqR69",
-      "kind": "Original folder"
+      "kind": "Original folder",
+      "id": "r04-9",
+      "level": "Professional",
+      "discipline": "Structural",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "disciplines",
       "title": "Geotechnical engineering",
       "description": "Original notes",
       "url": "https://drive.google.com/drive/folders/1VwGpkz-PEqTg0V3J_uu2iq_nbKgZ6fAc",
-      "kind": "Original folder"
+      "kind": "Original folder",
+      "id": "r04-10",
+      "level": "Professional",
+      "discipline": "Geotechnical",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "disciplines",
       "title": "Highway and transportation",
       "description": "Original notes",
       "url": "https://drive.google.com/drive/folders/1DQUavcqikMsPnmat9wOtSAPe5qkE1TmZ",
-      "kind": "Original folder"
+      "kind": "Original folder",
+      "id": "r04-11",
+      "level": "Professional",
+      "discipline": "Transportation",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "disciplines",
       "title": "Hydrology",
       "description": "Original notes",
       "url": "https://drive.google.com/drive/folders/1hENrm7PozfVRNFND2Ljbfh51CYpOewlI",
-      "kind": "Original folder"
+      "kind": "Original folder",
+      "id": "r04-12",
+      "level": "Professional",
+      "discipline": "Hydropower & Water",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "disciplines",
       "title": "Engineering economics",
       "description": "Original notes and practice materials",
       "url": "https://drive.google.com/drive/folders/1EjELUvTL57s2Y0fzeFB7FtJ_eJXxIvxq",
-      "kind": "Original folder"
+      "kind": "Original folder",
+      "id": "r04-13",
+      "level": "Professional",
+      "discipline": "Construction & Management",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "papers",
       "title": "Civil Engineer — 2081-05-29",
       "description": "Objective examination paper; answer key not verified",
       "url": "https://drive.google.com/file/d/1gRHBhSMvvSrJiNHrGxzwcH5qMH_KR1VX/view",
-      "kind": "Original PDF"
+      "kind": "Original PDF",
+      "id": "r04-14",
+      "level": "Professional",
+      "discipline": "General",
+      "subject": "",
+      "type": "PDF",
+      "status": "Indexed"
     },
     {
       "group": "papers",
       "title": "Civil Engineer — 2081-05-08",
       "description": "Examination paper; answer key not verified",
       "url": "https://drive.google.com/file/d/1yOBP1mpzpogmplTo7FqApPMWap6nuHAp/view",
-      "kind": "Original PDF"
+      "kind": "Original PDF",
+      "id": "r04-15",
+      "level": "Professional",
+      "discipline": "General",
+      "subject": "",
+      "type": "PDF",
+      "status": "Indexed"
     },
     {
       "group": "papers",
       "title": "APEX economics practice — set 1",
       "description": "Original practice PDF",
       "url": "https://drive.google.com/file/d/1xadI-EcX6JhxJX9TCdnU-iaQde25aNjc/view",
-      "kind": "Original PDF"
+      "kind": "Original PDF",
+      "id": "r04-16",
+      "level": "Professional",
+      "discipline": "Construction & Management",
+      "subject": "",
+      "type": "PDF",
+      "status": "Indexed"
     },
     {
       "group": "professional",
       "title": "Nepal Engineering Council Act 2055",
       "description": "Existing legal reference; not a complete licensure syllabus",
       "url": "https://drive.google.com/file/d/1Ktsb-JQ7OEAzRvnyh_iPqp7S23dDO0Dg/view",
-      "kind": "Original PDF"
+      "kind": "Original PDF",
+      "id": "r04-17",
+      "level": "Professional",
+      "discipline": "General",
+      "subject": "",
+      "type": "PDF",
+      "status": "Indexed"
     },
     {
       "group": "professional",
       "title": "NEA engineering training",
       "description": "Original class and standard-file collections; use authorized guide",
       "url": "https://drive.google.com/drive/u/0/search?q=00%20START%20HERE%20%E2%80%94%20Study%20Resources",
-      "kind": "Signed-in Drive search"
+      "kind": "Signed-in Drive search",
+      "id": "r04-18",
+      "level": "Professional",
+      "discipline": "General",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "professional",
       "title": "NEC licensure",
       "description": "Dedicated archive presently not verified as populated; see authorized guide",
       "url": "https://drive.google.com/drive/u/0/search?q=00%20START%20HERE%20%E2%80%94%20Study%20Resources",
-      "kind": "Signed-in Drive search"
+      "kind": "Signed-in Drive search",
+      "id": "r04-19",
+      "level": "Professional",
+      "discipline": "General",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "extraction",
       "title": "Four-in-one extraction runs",
       "description": "Existing run folders; continue from latest verified receipt",
       "url": "https://drive.google.com/drive/u/0/search?q=04%20Extraction%20Runs",
-      "kind": "Signed-in Drive search"
+      "kind": "Signed-in Drive search",
+      "id": "r04-20",
+      "level": "Research & Operations",
+      "discipline": "General",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "extraction",
       "title": "Shared extraction dashboard",
       "description": "Published progress, not a live source synchronization guarantee",
       "url": "https://pailapilates09-sys.github.io/CAD_Test-Facility/progress/",
-      "kind": "Progress dashboard"
+      "kind": "Progress dashboard",
+      "id": "r04-21",
+      "level": "Research & Operations",
+      "discipline": "General",
+      "subject": "",
+      "type": "Web resource",
+      "status": "Indexed"
     },
     {
       "group": "extraction",
       "title": "Research Lab",
       "description": "Research papers and document engineering",
       "url": "https://fabingurung.github.io/jp-research-lab/",
-      "kind": "Owner website"
+      "kind": "Owner website",
+      "id": "r04-22",
+      "level": "Research & Operations",
+      "discipline": "General",
+      "subject": "",
+      "type": "Web resource",
+      "status": "Indexed"
     },
     {
       "group": "hydropower",
       "title": "MSc Hydropower Engineering",
       "description": "Dedicated coursework group; use signed-in Drive discovery",
       "url": "https://drive.google.com/drive/u/0/search?q=05%20MSc%20Hydropower%20Engineering",
-      "kind": "Signed-in Drive search"
+      "kind": "Signed-in Drive search",
+      "id": "r04-23",
+      "level": "Masters",
+      "discipline": "Hydropower & Water",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "hydropower",
       "title": "Hydropower study and research",
       "description": "Coursework, Lok Sewa resources and Research Lab navigation",
       "url": "https://fabingurung.github.io/jp-study-hub/hydropower/",
-      "kind": "Study Hub page"
+      "kind": "Study Hub page",
+      "id": "r04-24",
+      "level": "Professional",
+      "discipline": "Hydropower & Water",
+      "subject": "",
+      "type": "Web resource",
+      "status": "Indexed"
     },
     {
       "group": "hydropower",
       "title": "Lok Sewa hydropower notes",
       "description": "Original APEX subject folder",
       "url": "https://drive.google.com/drive/folders/1XFgbSXVOP2ilZAYWzBJeOGOurCQvW1Eq",
-      "kind": "Original folder"
+      "kind": "Original folder",
+      "id": "r04-25",
+      "level": "Professional",
+      "discipline": "Hydropower & Water",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "hydropower",
       "title": "Supplementary hydropower notes",
       "description": "Existing Lok Sewa source folder",
       "url": "https://drive.google.com/drive/folders/15bUXSL_8P2zxEoApQOwWqKfST_1PkTQ7",
-      "kind": "Original folder"
+      "kind": "Original folder",
+      "id": "r04-26",
+      "level": "Professional",
+      "discipline": "Hydropower & Water",
+      "subject": "",
+      "type": "Collection",
+      "status": "Indexed"
     },
     {
       "group": "worked",
       "title": "MTH504 past papers and worked answers",
       "description": "16 recorded events; five expanded answer supplements, including 2025 Fall, 2025 Spring and 2026 Internal",
       "url": "https://fabingurung.github.io/jp-study-hub/subjects/mth504/answers/",
-      "kind": "Study Hub page"
+      "kind": "Study Hub page",
+      "id": "r04-27",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "Web resource",
+      "status": "Indexed"
     },
     {
       "group": "worked",
       "title": "MTH504 2021 Fall worked answers R01 PDF",
       "description": "Seven-page detailed answer supplement; direct download",
       "url": "https://fabingurung.github.io/jp-study-hub/subjects/mth504/answers/MTH504_2021_Fall_Worked_Answers_R01.pdf",
-      "kind": "Public study PDF"
+      "kind": "Public study PDF",
+      "id": "r04-28",
+      "level": "Legacy",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "PDF",
+      "status": "Historical R01"
     },
     {
       "group": "worked",
       "title": "MTH504 2024 Fall worked answers R01 PDF",
       "description": "15-page detailed worked paper; tables and original scan review",
       "url": "https://fabingurung.github.io/jp-study-hub/subjects/mth504/answers/MTH504_2024_Fall_Worked_Answers_R01.pdf",
-      "kind": "Public study PDF"
+      "kind": "Public study PDF",
+      "id": "r04-29",
+      "level": "Legacy",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "PDF",
+      "status": "Historical R01"
     },
     {
       "group": "worked",
       "title": "MTH504 2025 FALL worked answers R01 PDF",
       "description": "17-page A4 question-by-question edition; Frozen transcript study edition; original scan not independently located; spline and missing-data qualifications retained.",
       "url": "https://fabingurung.github.io/jp-study-hub/subjects/mth504/answers/MTH504_2025_Fall_Worked_Answers_R01.pdf",
-      "kind": "Public study PDF"
+      "kind": "Public study PDF",
+      "id": "r04-30",
+      "level": "Legacy",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "PDF",
+      "status": "Historical R01"
     },
     {
       "group": "worked",
       "title": "MTH504 2025 SPRING worked answers R01 PDF",
       "description": "16-page A4 question-by-question edition; Original scan checked; Q2(c) printed 20473 vs 2.0473; Q7(a) exponent discrepancy; both variants treated.",
       "url": "https://fabingurung.github.io/jp-study-hub/subjects/mth504/answers/MTH504_2025_Spring_Worked_Answers_R01.pdf",
-      "kind": "Public study PDF"
+      "kind": "Public study PDF",
+      "id": "r04-31",
+      "level": "Legacy",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "PDF",
+      "status": "Historical R01"
     },
     {
       "group": "worked",
       "title": "MTH504 2026 INTERNAL worked answers R01 PDF",
       "description": "15-page A4 question-by-question edition; Frozen transcript study edition; original scan not independently located; unspecified mesh and boundary conditions treated conditionally.",
       "url": "https://fabingurung.github.io/jp-study-hub/subjects/mth504/answers/MTH504_2026_Internal_Worked_Answers_R01.pdf",
-      "kind": "Public study PDF"
+      "kind": "Public study PDF",
+      "id": "r04-32",
+      "level": "Legacy",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "PDF",
+      "status": "Historical R01"
+    },
+    {
+      "id": "r05-33",
+      "group": "library-palace",
+      "title": "MTH504 · 2021 Fall · R02",
+      "description": "14 occurrences · 15 pages. Expanded Drive edition.",
+      "url": "https://drive.google.com/drive/u/0/search?q=MTH504_2021_Fall_Worked_Answers_R02.pdf",
+      "kind": "Signed-in Drive search",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "PDF",
+      "status": "Current edition"
+    },
+    {
+      "id": "r05-34",
+      "group": "library-palace",
+      "title": "MTH504 · 2024 Fall · R02",
+      "description": "14 occurrences · 18 pages. Expanded Drive edition.",
+      "url": "https://drive.google.com/drive/u/0/search?q=MTH504_2024_Fall_Worked_Answers_R02.pdf",
+      "kind": "Signed-in Drive search",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "PDF",
+      "status": "Current edition"
+    },
+    {
+      "id": "r05-35",
+      "group": "library-palace",
+      "title": "MTH504 · 2025 Spring · R02",
+      "description": "15 occurrences · 19 pages. Expanded Drive edition.",
+      "url": "https://drive.google.com/drive/u/0/search?q=MTH504_2025_Spring_Worked_Answers_R02.pdf",
+      "kind": "Signed-in Drive search",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "PDF",
+      "status": "Current edition"
+    },
+    {
+      "id": "r05-36",
+      "group": "library-palace",
+      "title": "MTH504 · 2025 Fall · R02",
+      "description": "16 occurrences · 20 pages. Expanded Drive edition.",
+      "url": "https://drive.google.com/drive/u/0/search?q=MTH504_2025_Fall_Worked_Answers_R02.pdf",
+      "kind": "Signed-in Drive search",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "PDF",
+      "status": "Current edition"
+    },
+    {
+      "id": "r05-37",
+      "group": "library-palace",
+      "title": "MTH504 · 2026 Internal · R02",
+      "description": "14 occurrences · 16 pages. Expanded Drive edition.",
+      "url": "https://drive.google.com/drive/u/0/search?q=MTH504_2026_Internal_Worked_Answers_R02.pdf",
+      "kind": "Signed-in Drive search",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "PDF",
+      "status": "Current edition"
+    },
+    {
+      "id": "r05-38",
+      "group": "library-palace",
+      "title": "MTH504 · 2025 Internal · R01 DRAFT",
+      "description": "15 occurrences · 16 pages. Frozen transcript; original scan review pending.",
+      "url": "https://drive.google.com/drive/u/0/search?q=MTH504_2025_Internal_Worked_Answers_R01_DRAFT.pdf",
+      "kind": "Signed-in Drive search",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "PDF",
+      "status": "Study draft"
+    },
+    {
+      "id": "r05-39",
+      "group": "library-palace",
+      "title": "MTH504 · 2023 Fall · R01 DRAFT",
+      "description": "15 occurrences · 16 pages. Frozen transcript; original scan review pending.",
+      "url": "https://drive.google.com/drive/u/0/search?q=MTH504_2023_Fall_Worked_Answers_R01_DRAFT.pdf",
+      "kind": "Signed-in Drive search",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "PDF",
+      "status": "Study draft"
+    },
+    {
+      "id": "r05-40",
+      "group": "library-palace",
+      "title": "MTH504 · 2021 Fall · Editable R01 master",
+      "description": "Editable historical master; not equivalent to R02 PDF.",
+      "url": "https://drive.google.com/drive/u/0/search?q=MTH504%20%E2%80%94%202021%20Fall%20%E2%80%94%20Detailed%20Worked%20Answers%20R01",
+      "kind": "Signed-in Drive search",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "Google Doc",
+      "status": "Historical master"
+    },
+    {
+      "id": "r05-41",
+      "group": "library-palace",
+      "title": "MTH504 · 2024 Fall · Editable R01 master",
+      "description": "Editable historical master; not equivalent to R02 PDF.",
+      "url": "https://drive.google.com/drive/u/0/search?q=MTH504%20%E2%80%94%202024%20Fall%20%E2%80%94%20Detailed%20Worked%20Answers%20R01",
+      "kind": "Signed-in Drive search",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "Google Doc",
+      "status": "Historical master"
+    },
+    {
+      "id": "r05-42",
+      "group": "library-palace",
+      "title": "MTH504 · 2025 Spring · Editable R01 master",
+      "description": "Editable historical master; not equivalent to R02 PDF.",
+      "url": "https://drive.google.com/drive/u/0/search?q=MTH504_2025_Spring_Worked_Answers_R01",
+      "kind": "Signed-in Drive search",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "Google Doc",
+      "status": "Historical master"
+    },
+    {
+      "id": "r05-43",
+      "group": "library-palace",
+      "title": "MTH504 · 2025 Fall · Editable R01 master",
+      "description": "Editable historical master; not equivalent to R02 PDF.",
+      "url": "https://drive.google.com/drive/u/0/search?q=MTH504_2025_Fall_Worked_Answers_R01",
+      "kind": "Signed-in Drive search",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "Google Doc",
+      "status": "Historical master"
+    },
+    {
+      "id": "r05-44",
+      "group": "library-palace",
+      "title": "MTH504 · 2026 Internal · Editable R01 master",
+      "description": "Editable historical master; not equivalent to R02 PDF.",
+      "url": "https://drive.google.com/drive/u/0/search?q=MTH504_2026_Internal_Worked_Answers_R01",
+      "kind": "Signed-in Drive search",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "Google Doc",
+      "status": "Historical master"
+    },
+    {
+      "id": "r05-45",
+      "group": "library-palace",
+      "title": "MTH504 · Numerical solution template V000001",
+      "description": "Permanent numerical answer standard.",
+      "url": "https://drive.google.com/drive/u/0/search?q=JP-NMA-PDF-01_Numerical_Solution_Template_V000001.pdf",
+      "kind": "Signed-in Drive search",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "PDF",
+      "status": "Template"
+    },
+    {
+      "id": "r05-46",
+      "group": "library-palace",
+      "title": "MTH504 · Current exam pass pack",
+      "description": "Maintained exam pass pack cabinet.",
+      "url": "https://drive.google.com/drive/u/0/search?q=01_CURRENT_EXAM_PASS_PACK",
+      "kind": "Signed-in Drive search",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "Google Doc",
+      "status": "Indexed"
+    },
+    {
+      "id": "r05-47",
+      "group": "library-palace",
+      "title": "MTH504 · Publishing and Python runbook",
+      "description": "Existing editable runbook; no new execution.",
+      "url": "https://drive.google.com/drive/u/0/search?q=MTH504_COLAB_GITHUB_PUBLISHING_RUNBOOK_v1.md",
+      "kind": "Signed-in Drive search",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "Code & runbook",
+      "status": "Indexed"
+    },
+    {
+      "id": "r05-48",
+      "group": "library-palace",
+      "title": "MTH504 · Worked-paper cabinet",
+      "description": "Original Drive cabinet; current PDFs and historical masters.",
+      "url": "https://drive.google.com/drive/u/0/search?q=03_WORKED_PAPER_PDF_AND_EDITABLE_MASTERS",
+      "kind": "Signed-in Drive search",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "Collection",
+      "status": "Indexed"
+    },
+    {
+      "id": "r05-49",
+      "group": "library-palace",
+      "title": "MTH504 · R05 worked records",
+      "description": "Structured records with original IDs.",
+      "url": "https://drive.google.com/drive/u/0/search?q=MTH504_R05_draft_worked_records.json",
+      "kind": "Signed-in Drive search",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "MTH504",
+      "type": "Reference",
+      "status": "Study draft"
+    },
+    {
+      "id": "r05-50",
+      "group": "library-palace",
+      "title": "STR501 · Subject study system",
+      "description": "Existing authorized source and study cabinet.",
+      "url": "https://drive.google.com/drive/u/0/search?q=STR501",
+      "kind": "Signed-in Drive search",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "STR501",
+      "type": "Collection",
+      "status": "Indexed"
+    },
+    {
+      "id": "r05-51",
+      "group": "library-palace",
+      "title": "STR715 · Subject study system",
+      "description": "Existing authorized source and study cabinet.",
+      "url": "https://drive.google.com/drive/u/0/search?q=STR715",
+      "kind": "Signed-in Drive search",
+      "level": "Masters",
+      "discipline": "Structural",
+      "subject": "STR715",
+      "type": "Collection",
+      "status": "Indexed"
+    },
+    {
+      "id": "r05-52",
+      "group": "library-palace",
+      "title": "Study Hub · Private Memory Wall V000001",
+      "description": "Exact private links and permanent study rules.",
+      "url": "https://drive.google.com/drive/u/0/search?q=JP_Study_Hub_Memory_Wall_V000001.md",
+      "kind": "Signed-in Drive search",
+      "level": "General",
+      "discipline": "General",
+      "subject": "",
+      "type": "Reference",
+      "status": "Control"
+    },
+    {
+      "id": "r05-53",
+      "group": "library-palace",
+      "title": "Study Hub · Cabinet index R02",
+      "description": "Curated private continuation index; supplements R01.",
+      "url": "https://drive.google.com/drive/u/0/search?q=JP_Study_Hub_Cabinet_Index_R02.json",
+      "kind": "Signed-in Drive search",
+      "level": "General",
+      "discipline": "General",
+      "subject": "",
+      "type": "Reference",
+      "status": "Control"
+    },
+    {
+      "id": "r05-54",
+      "group": "library-palace",
+      "title": "Historical study applications",
+      "description": "Original R04 reading room preserved.",
+      "url": "https://fabingurung.github.io/jp-study-hub/legacy-study-apps.html",
+      "kind": "Study Hub page",
+      "level": "Legacy",
+      "discipline": "General",
+      "subject": "",
+      "type": "Web resource",
+      "status": "Historical"
     }
   ],
-  "revision": "source-navigation-r03"
+  "revision": "R05",
+  "levels": [
+    "Masters",
+    "Bachelor",
+    "Professional",
+    "Research & Operations",
+    "General",
+    "Legacy"
+  ],
+  "shelves": [
+    "Structural",
+    "Hydropower & Water",
+    "Construction & Management",
+    "Sanitary & Environmental",
+    "Geotechnical",
+    "Transportation"
+  ]
 }
