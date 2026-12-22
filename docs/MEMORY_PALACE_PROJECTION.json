@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "kind": "NATIVE_GOOGLE_DOC_REVIEWED_PROJECTION",
+  "owner": "FabinGurung/jp-study-hub",
+  "document_title_prefix": "Memory Palace — jp-study-hub — LIVE V000001",
+  "source_mode": "authorized manual export; owner review required; no private source identifier in Git",
+  "baseline_ref": "pages-live",
+  "first_verified_date": "2026-12-23",
+  "files": {
+    "docs/STUDY_HUB_MEMORY_WALL.md": {
+      "git_blob_sha": "18c46cfbeb6264224b0232334db57efef3e3fbd0",
+      "final_newline": true,
+      "sha256": "623f169ebd3e48b51d9f6b7f47e40b574354e78e3f8ac6122f0e444a23599f72"
+    },
+    "docs/memory-wall/index.html": {
+      "git_blob_sha": "59c11ad3ce2adfb15ee81a106cf73b75e45e743c",
+      "final_newline": false,
+      "sha256": "a974658adb1edf812892eee7b5928a48f6399a07675d0aad69f44e8c27469006"
+    }
+  },
+  "approved_export_sha256": "45db6f3615803a64b1c7568ecce4e36d7d03fbdf557648b95aac1052eb7fa3f0"
+}
