@@ -8,15 +8,15 @@
   "first_verified_date": "2026-12-23",
   "files": {
     "docs/STUDY_HUB_MEMORY_WALL.md": {
-      "git_blob_sha": "80f22eddb52977ed6cf97bebf934e313189c4960",
+      "git_blob_sha": "3a6cb09f6de7d97ba267da552268c0e97c967ce6",
       "final_newline": true,
-      "sha256": "170265d6f813d2d53e2ee82c7f94c8d9c404ca6b20923ffa663b4c2a7e926872"
+      "sha256": "a490e484a247c10eb17d36e002f0a6b023a569358f4d6143790b47312ce90235"
     },
     "docs/memory-wall/index.html": {
-      "git_blob_sha": "5f45a7a243ff9a9bb0c385100d83276ec81efb5c",
+      "git_blob_sha": "46002d1caf5235b6e8bb49f2465a57e42fe302ab",
       "final_newline": false,
-      "sha256": "06c0f708def347eb7c30c783b404be0a5aa7b18829997dc0578f5b9e7ab78b07"
+      "sha256": "355dd278bbbb60761efb8758e589072a34a1e901021288db2b8768e31a3c74d6"
     }
   },
-  "approved_export_sha256": "f4c0109508a5a93e9c3bd5ee8c46be2f783baa04b5a3eb43a887408fd6f8b42c"
+  "approved_export_sha256": "7fab2d2c08247a88541bc20a14b71816f0cdbfe0e227b281970322fd37ad3d34"
 }
